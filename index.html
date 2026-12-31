@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Avinash Singh portfolio</title>
+<meta name="claude:search" content="Portfolio of Avinash Singh, game developer working in Unity and C#: King of Cricket, Pizza Pile-Up, VismoVision, Altrova Character Creator.">
+<meta name="description" content="Avinash Singh is a game developer working in Unity and C#. Play King of Cricket and see Pizza Pile-Up.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@85,500;85,600;100,400;100,500;100,600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/swing-vr.webp">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<header class="top">
+  <a class="me" href="#home">Avinash Singh</a>
+  <nav aria-label="Sections"><a href="#games">Games</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="say">
+    <h1><span class="ln"><span>Avinash Singh,</span></span> <span class="ln"><span>game developer</span></span></h1>
+    <p>I work in Unity and C#, with a focus on responsive gameplay and clean, maintainable code.</p>
+    <div class="acts"><a class="btn" href="#games">See the games</a><a class="lnk" href="https://avi4141.itch.io/king-of-cricket" target="_blank" rel="noopener">Play King of Cricket</a></div>
+  </div>
+  <div class="stage" id="stage">
+    <img class="disc" src="img/ground.webp" alt="" width="1000" height="1000">
+    <div class="tower" role="img" aria-label="Collage: the batsman from King of Cricket, wearing a VR headset, stands on a tower of pizzas from Pizza Pile-Up, in front of the cricket ground seen from above">
+      <img class="pz" src="img/pizza.webp" alt=""><img class="pz" src="img/pizza.webp" alt=""><img class="pz" src="img/pizza.webp" alt=""><img class="pz" src="img/pizza.webp" alt=""><img class="pz" src="img/pizza.webp" alt="">
+    </div>
+    <div class="crew">
+      <span class="wkt" aria-hidden="true"><img src="img/stump.webp" alt=""><img src="img/stump.webp" alt=""><img src="img/stump.webp" alt=""><img class="bail" src="img/bail.webp" alt=""><img class="bail" src="img/bail.webp" alt=""></span>
+      <button class="bat" id="bat" aria-label="Swing the bat"><canvas width="472" height="660"></canvas></button>
+    </div>
+    <img class="ball" id="ball" src="img/ball.webp" alt="">
+    <span class="tip" aria-hidden="true">Tap the batsman</span>
+  </div>
+</section>
+
+<section id="games">
+  <h2>Games</h2>
+
+  <article class="game" id="cricket">
+    <div class="crick" id="crick" role="img" aria-label="Collage from King of Cricket: a bowler runs in across a floodlit stadium towards the stumps while the umpire watches">
+      <div class="ph big"><img src="img/stadium.webp" alt="" width="1280" height="720"></div>
+      <span class="wkt" id="wkt"><img src="img/stump.webp" alt=""><img src="img/stump.webp" alt=""><img src="img/stump.webp" alt=""><img class="bail" src="img/bail.webp" alt=""><img class="bail" src="img/bail.webp" alt=""></span>
+      <i class="shade" id="bshade"></i><canvas class="run" id="run" width="320" height="501"></canvas>
+      <img class="ball2" id="ball2" src="img/ball.webp" alt="">
+      <img class="ump" src="img/umpire.webp" alt="">
+    </div>
+    <div class="l"><h3>King of Cricket</h3><p>A 3D arcade cricket game you can play right now in your browser. Hit Space as the marker crosses the perfect zone and send the ball over the rope.</p><a class="btn" href="https://avi4141.itch.io/king-of-cricket" target="_blank" rel="noopener">Play it on itch.io</a></div>
+    <dl class="r"><div><dt>Platform</dt><dd>Web browser</dd></div><div><dt>Made with</dt><dd>HTML5, AI-assisted</dd></div><div><dt>Status</dt><dd>Released, free to play</dd></div></dl>
+    <ul class="pts">
+      <li><div class="ph k1"><img loading="lazy" src="img/scene.webp" alt="The batsman at the crease under floodlights"></div><b>Nine shots, three ways to play each</b><span>Aim all around the ground, then go lofted, along the ground or defend.</span></li>
+      <li><div class="ph k2"><img loading="lazy" src="img/field.webp" alt="The bowling view, with fielders to place"></div><b>Bowl and set the field</b><span>Six deliveries, and nine outfielders you can drag wherever you want them.</span></li>
+      <li><div class="ph k3"><img loading="lazy" src="img/aerial.webp" alt="The whole stadium from above, with the city behind"></div><b>See it from anywhere</b><span>A 360° camera, 2, 10 or 20 overs, by day or under lights.</span></li>
+    </ul>
+  </article>
+
+  <article class="game two" id="pizza">
+    <div class="pie" role="img" aria-label="Collage from Pizza Pile-Up: a leaning pizza tower in a brick pizzeria, two phone screens, the logo and flying pizzas">
+      <i class="paper"></i>
+      <div class="ph tall"><img loading="lazy" src="img/tower.webp" alt="" width="1100" height="1760"></div>
+      <img class="fly f1" data-d="-.16" loading="lazy" src="img/pizza.webp" alt="">
+      <div class="phone a" data-d="-.05"><img loading="lazy" src="img/screen-1.webp" alt="" width="540" height="960"></div>
+      <div class="phone b" data-d="-.12"><img loading="lazy" src="img/screen-3.webp" alt="" width="540" height="960"></div>
+      <img class="logo" data-d="-.08" loading="lazy" src="img/logo.webp" alt="">
+      <img class="fly f2" data-d="-.24" loading="lazy" src="img/pizza.webp" alt="">
+    </div>
+    <div class="txt">
+      <h3>Pizza Pile-Up</h3><p>One tap drops a pizza onto the tower. Land it well and the stack grows. Miss, and the whole thing comes down.</p>
+      <dl><div><dt>Platform</dt><dd>Android</dd></div><div><dt>Made with</dt><dd>Unity 6, C#</dd></div><div><dt>My role</dt><dd>Concept, design, code</dd></div><div><dt>Status</dt><dd>Coming to Google Play</dd></div></dl>
+      <ul class="notes"><li><b>A wobble you can read</b><span>The tower bends on a damped spring, so players see trouble coming.</span></li><li><b>Any height, few draw calls</b><span>Batched meshes and GPU instancing draw the whole tower.</span></li><li><b>Sound made in code</b><span>Music and effects are synthesised when the game starts.</span></li></ul>
+    </div>
+  </article>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="lead">Game developer. 1 year, contributing to two live projects.</p>
+  <div class="jobs">
+    <article>
+      <div class="art eye" id="eye" role="img" aria-label="Illustration: a VR headset in front of an eye test chart">
+        <i class="bg"></i>
+        <div class="chart"><span>E</span><span>F P</span><span>T O Z</span><span>L P E D</span></div>
+        <img class="hs" data-d="-.06" loading="lazy" src="img/headset.webp" alt=""><img class="ct" data-d="-.13" loading="lazy" src="img/control.webp" alt="">
+      </div>
+      <h3>VismoVision</h3><p>A VR app for vision testing, built in Unity. I contributed to its development.</p>
+    </article>
+    <article>
+      <div class="art kit" id="kit">
+        <i class="bg"></i>
+        <img class="pal p1" data-d="-.05" loading="lazy" src="img/who-0.webp" alt=""><img class="pal p2" data-d="-.05" loading="lazy" src="img/who-2.webp" alt="">
+        <div class="doll" role="group" aria-label="Illustration: a character you can change. Pick a part to swap it.">
+          <div class="slot" data-part="legs"></div><div class="slot" data-part="body"></div><div class="slot" data-part="head"></div>
+          <button class="hit h" aria-label="Change the head"></button><button class="hit b" aria-label="Change the body"></button><button class="hit g" aria-label="Change the legs"></button>
+        </div>
+        <button class="mix" id="mix">Mix it up</button>
+      </div>
+      <h3>Altrova Character Creator</h3><p>A Unity app where people build and customise their own characters. I contributed to its development.</p>
+    </article>
+  </div>
+  <div class="edu"><b>Chitkara University</b><span>Bachelor of Engineering (B.E.), 2026</span></div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul class="does">
+    <li><div class="tile"><i></i><canvas class="t-bat" id="tbat" width="472" height="660"></canvas></div><b>Player controls</b><span>Timed batting, one-tap drops</span></li>
+    <li><div class="tile"><i></i><img class="t-bowl" loading="lazy" src="img/bowler.webp" alt=""></div><b>NPC behaviour</b><span>Bowlers and fielders</span></li>
+    <li><div class="tile"><i></i><span class="t-stack"><img loading="lazy" src="img/pizza.webp" alt=""><img loading="lazy" src="img/pizza.webp" alt=""><img loading="lazy" src="img/pizza.webp" alt=""></span></div><b>Stacking and balance</b><span>Lean, wobble and collapse</span></li>
+    <li><div class="tile"><i></i><div class="phone t-ph"><img loading="lazy" src="img/screen-2.webp" alt=""></div></div><b>Mobile performance</b><span>Mesh batching, GPU instancing</span></li>
+    <li><div class="tile"><i></i><img class="t-who" loading="lazy" src="img/who-2.webp" alt=""></div><b>Character customisation</b><span>Altrova Character Creator</span></li>
+    <li><div class="tile"><i></i><img class="t-hs" loading="lazy" src="img/headset.webp" alt=""></div><b>Virtual reality</b><span>VismoVision</span></li>
+  </ul>
+  <dl class="sk"><div><dt>Engine</dt><dd>Unity</dd></div><div><dt>Language</dt><dd>C#</dd></div><div><dt>Tools</dt><dd>Git, Visual Studio, Blender</dd></div><div><dt>Platforms</dt><dd>Android, Windows, VR, web</dd></div></dl>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="fx">
+    <h2>Get in touch</h2>
+    <p>I'm happy to talk about game development roles, or to hear what you think of these games.</p>
+    <a class="mail" href="mailto:avinashsingh790320@gmail.com">avinashsingh790320<wbr>@gmail.com</a>
+    <div class="end"><button id="copy">Copy email</button><a href="https://avi4141.itch.io" target="_blank" rel="noopener">itch.io: @avi4141</a></div>
+  </div>
+  <div class="catch" id="catch" aria-hidden="true"><img class="kp" loading="lazy" src="img/keeper.webp" alt=""><img class="ball3" src="img/ball.webp" alt=""></div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
